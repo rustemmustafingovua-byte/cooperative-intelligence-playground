@@ -1,0 +1,22 @@
+services:
+  - type: web
+    name: cooperative-intelligence-playground
+    runtime: node
+    plan: starter
+    buildCommand: npm install && npm run build
+    startCommand: npm start
+    autoDeploy: true
+    healthCheckPath: /api/health
+    disk:
+      name: lifex-data
+      mountPath: /var/data
+      sizeGB: 1
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: DATA_FILE_PATH
+        value: /var/data/database.json
+      # Optional: set in Render dashboard if you want real Gemini responses.
+      # Without it the app uses built-in demo AI and remains fully usable.
+      - key: GEMINI_API_KEY
+        sync: false

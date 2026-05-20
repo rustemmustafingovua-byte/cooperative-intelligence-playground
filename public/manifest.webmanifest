@@ -1,0 +1,18 @@
+{
+  "name": "Cooperative Intelligence Playground",
+  "short_name": "LifeX",
+  "description": "Автономный каталог лайфхаков с ИИ-оценкой — работает без сервера",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#4f46e5",
+  "lang": "ru",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

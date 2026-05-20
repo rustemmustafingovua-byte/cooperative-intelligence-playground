@@ -1,0 +1,6 @@
+{
+  "name": "Cooperative Intelligence Playground",
+  "description": "Интерактивный прототип: каталог лайфхаков, игровые кредиты IQC, оценка LLM-агентами и пре-модерация",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

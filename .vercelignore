@@ -1,0 +1,6 @@
+node_modules
+server.ts
+database.json
+dist/server.cjs
+*.md
+!README.md
